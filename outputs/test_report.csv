@@ -1,0 +1,7 @@
+Case ID,Input,Expected Behavior,Actual Behavior,Result
+TC01,"Study hours: [1, 1.5, 2, 2.5, 3, 3.5, 4, 5]",Mean should be 2.8125,Mean = 2.8125,Pass
+TC02,"Study hours: [1, 1.5, 2, 2.5, 3, 3.5, 4, 5]",Median should be 2.75,Median = 2.75,Pass
+TC03,"Study hours: [1, 1.5, 2, 2.5, 3, 3.5, 4, 5]",Population variance should be 1.55859375,Variance = 1.55859375,Pass
+TC04,"Constant vector: [5, 5, 5, 5, 5, 5, 5, 5]",Correlation should be undefined,Standard deviation = 0; correlation is undefined,Pass
+TC05,Outlier: Replace 5 with 25,Mean and variance should increase,Mean and variance increased,Pass
+TC06,"Learning rates: 0.001, 0.01, 0.1",Loss should decrease during gradient descent,Loss decreased for all three learning rates,Pass
